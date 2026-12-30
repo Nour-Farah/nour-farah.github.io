@@ -1,6 +1,6 @@
 ---
 image: ../../assets/artworks/maliks-christmas-wrapping-paper-hnjt7h.webp
-title: Maliks Christmas Wrapping Paper Design
+title: Maliks - Christmas Wrapping Paper Design
 status: inquire
 alt: Maliks Christmas Wrapping Paper Design
 order: 0
