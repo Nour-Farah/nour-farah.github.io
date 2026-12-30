@@ -14,7 +14,7 @@ Simply placing "Merry Christmas" next to the Maliks logo and calling it a day wa
 
 Our goal was to design a distinctive, engaging wrapping paper that still carried the Christmas spirit
 
-From the start, we had a clear vision: *an ugly Christmas sweater*
+From the start, we had a clear vision: **an ugly Christmas sweater**
 
 And that's exactly what we went for
 
